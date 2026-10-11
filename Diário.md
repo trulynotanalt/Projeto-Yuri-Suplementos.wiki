@@ -21,12 +21,12 @@ Realização dos requisitos da entrega parcial do dia 13/10/2026.
 ## Próximo passo: 
 Criação das camadas C e V do MCV -- Controlers -- e -- Views -- Contendo as funções e operações de cada entidade além dos arquivos HTML e CSS para visualização das operações e entidades funcionais do projeto.
 ## Dificuldades encontradas:
-Criação da tabela entermediária entre as entidades receita e produto e problemas de importação entre o database.py e entidades.py
+Criação da tabela entermediaria entre as entidades receita e produto e problemas de importação entre o database.py e entidades.py
 ## Como resolvi:
-Pesquisei sobre meus problemas no google e fui aos sites abaixo:
+Pesquisei sobre meus problemas no google e fui ao site abaixo:
 
 ### https://pt.stackoverflow.com/questions/239413/flask-relacionamento-de-tabelas-sqlalchemy
-### https://medium.com/@denis.volokh/the-circular-import-trap-in-python-and-how-to-escape-it-9fb22925dab6
+
 
 
 
