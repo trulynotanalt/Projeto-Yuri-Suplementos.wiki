@@ -17,6 +17,7 @@ Criação da Branch Models para tabelas e banco de dados.
 Criação das entidades do projeto junto de seus relacionamentos. 
 Construção das tabelas referentes ao banco de dados.
 Atualização do diário.
+Realização dos requisitos da entrega parcial do dia 13/10/2026.
 ## Próximo passo: 
 Criação das camadas C e V do MCV -- Controlers -- e -- Views -- Contendo as funções e operações de cada entidade além dos arquivos HTML e CSS para visualização das operações e entidades funcionais do projeto.
 ## Dificuldades encontradas:
