@@ -26,3 +26,15 @@ Criação da tabela entermediaria entre as entidades receita e produto e problem
 Pesquisei sobre meus problemas no google e fui ao site abaixo:
 
 ### https://pt.stackoverflow.com/questions/239413/flask-relacionamento-de-tabelas-sqlalchemy
+
+
+# Data 14/10/2026
+
+## O que foi feito: 
+Proteção das colunas no Models com "nullable = False.
+## Próximo passo: 
+Criação das camadas C e V do MCV -- Controlers -- e -- Views -- Contendo as funções e operações de cada entidade além dos arquivos HTML e CSS para visualização das operações e entidades funcionais do projeto.
+## Dificuldades encontradas: 
+Não houve dificuldade.
+## Como resolvi:
+Não precisei resolver pois não houve dificuldade.
