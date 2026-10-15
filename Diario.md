@@ -38,3 +38,19 @@ Criação das camadas C e V do MCV -- Controlers -- e -- Views -- Contendo as fu
 Não houve dificuldade.
 ## Como resolvi:
 Não precisei resolver pois não houve dificuldade.
+
+
+# Data 15/10/2026
+
+## O que foi feito: 
+Criação da pasta blueprints para separar e modularizar o projeto, dividindo templates e rotas de acordo com as entidades.
+Criação das entidades Compra e tabela intermediária compra_produto da relação N:N Compra e Produto.
+Separação da criação da classe Base. models -> database.py
+Criação da Pasta services para criar operações realizadas pelas entidades, como criar, deletar, atualizar e pegar o id de um usuário.
+Importação dos recursos básicos no app.py
+## Próximo passo: 
+Criação das camadas C e V do MCV -- Controlers -- e -- Views -- Contendo as funções e operações de cada rota além dos arquivos HTML e CSS para visualização das operações e entidades funcionais do projeto através de recursos de separação como os blueprints. Criação dos blueprints e definição base do tema visual do projeto.
+## Dificuldades encontradas: 
+Não houve dificuldade.
+## Como resolvi:
+Não precisei resolver pois não houve dificuldade.
