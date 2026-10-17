@@ -128,12 +128,20 @@ Não precisei resolver, pois não houve dificuldade.
 
 - Cria pasta Static com outra pasta css para arquivos de estilização das páginas html e futuras melhorias quando ao uso de imagens para os produtos sem precisar de uma base padrão.
 
-- Importa e registra todos os blueprints previamente no app.py para evitar erros, além da criação da rota que toma conta da página inicial, index.
+- Importação e registra todos os blueprints previamente no app.py para evitar erros, além da criação da rota que toma conta da página inicial, index.
+
+- Criação dos templates e estilização relacionados ao usuário: editar_usuario, excluir_usuario, login, cadastro, etc
+
+- Criação das rotas de excluir o usuário e editá-lo
 ## Próximo passo: 
-Criar o restante dos Views e Controllers necessários, além de integrar as diferentes páginas com seus respectivos backends.
+- Criar o restante dos Views e Controllers necessários, além de integrar as diferentes páginas com seus respectivos backends.
 ## Dificuldades encontradas: 
-esqueci como usar o select(._.).
+- esqueci como usar o select(._.).
+- Divergências na nomenclatura de algumas rotas nos blueprints. Essas divergências aconteciam no jinja, como por exemplo `url_for('user.perfil')` era o certo, mas lá estava `url_for('usuario.perfil')`.
+
 ## Como resolvi:
 fui na documentação do sqlalchemy.
 
 ### https://docs.sqlalchemy.org/en/20/orm/queryguide/select.html
+
+- Renomeando as rotas nos blueprints e nos url_for() dos templates, nada difícil.
