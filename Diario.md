@@ -112,9 +112,25 @@ Não precisei resolver, pois não houve dificuldade.
 
 # Data: 17/10/2026
 ## O que foi feito: 
-- começo das rotas do carrinho, inicio do html para testar futuramente com aplicações no backend e criação dos services do carrinho.
+- Começo das rotas do carrinho, inicio do html para testar futuramente com aplicações no backend e criação dos services do carrinho.
+
+- Criação dos templates para a página inicial ( index ) bem como para o arquivo base , arquivo adicional para rotatividade e controle dos comentários na página inicial e templates para a loja e os produtos específicos.
+
+- Corrige erros de lógica em seed.py, como adição da importação do método que cria o banco.
+
+- Criação de 2 novos métodos dentro do service do produto, buscando produtos no historico de compras e a listagem dos comentários sobre os produtos
+
+- Corrige declaração das rotas do blueprint Auth e a prepara para futuras interações entre os templates index, login  e cadastro.
+
+- Importa as rotas dentro do __init__.py dentro de cada blueprint para evitar possíveis erros ao executar o código.
+
+- Adiciona uma coluna na entidade carrinho que, por um erro, havia sido removida.
+
+- Cria pasta Static com outra pasta css para arquivos de estilização das páginas html e futuras melhorias quando ao uso de imagens para os produtos sem precisar de uma base padrão.
+
+- Importa e registra todos os blueprints previamente no app.py para evitar erros, além da criação da rota que toma conta da página inicial, index.
 ## Próximo passo: 
-criar arquivos temporários para validar a funcionalidade.
+Criar o restante dos Views e Controllers necessários, além de integrar as diferentes páginas com seus respectivos backends.
 ## Dificuldades encontradas: 
 esqueci como usar o select(._.).
 ## Como resolvi:
