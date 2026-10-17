@@ -108,3 +108,16 @@ Não houve dificuldade.
 ## Como resolvi
 
 Não precisei resolver, pois não houve dificuldade.
+
+
+# Data: 17/10/2026
+## O que foi feito: 
+- começo das rotas do carrinho, inicio do html para testar futuramente com aplicações no backend e criação dos services do carrinho.
+## Próximo passo: 
+criar arquivos temporários para validar a funcionalidade.
+## Dificuldades encontradas: 
+esqueci como usar o select(._.).
+## Como resolvi:
+fui na documentação do sqlalchemy.
+
+### https://docs.sqlalchemy.org/en/20/orm/queryguide/select.html
