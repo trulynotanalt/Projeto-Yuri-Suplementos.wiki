@@ -2,21 +2,21 @@
 
 ## O que foi feito
 
-Criação do repositório no GitHub + estruturação básica das pastas e arquivos.
+- Criação do repositório no GitHub + estruturação básica das pastas e arquivos.
 
 ## Próximo passo
 
-Definição do tema, entidades e relacionamentos.
+- Definição do tema, entidades e relacionamentos.
 
 ## Dificuldades encontradas
 
-Não houve dificuldade.
+- Não houve dificuldade.
 
 ## Como resolvi
 
-Não precisei resolver pois não houve dificuldade.
+- Não precisei resolver pois não houve dificuldade.
 
----
+
 
 # Data 11/10/2026
 
@@ -30,39 +30,39 @@ Não precisei resolver pois não houve dificuldade.
 
 ## Próximo passo
 
-Criação das camadas C e V do MCV -- Controlers -- e -- Views -- Contendo as funções e operações de cada entidade além dos arquivos HTML e CSS para visualização das operações e entidades funcionais do projeto.
+- Criação das camadas C e V do MCV -- Controlers -- e -- Views -- Contendo as funções e operações de cada entidade além dos arquivos HTML e CSS para visualização das operações e entidades funcionais do projeto.
 
 ## Dificuldades encontradas
 
-Criação da tabela entermediaria entre as entidades receita e produto e problemas de importação entre o database.py e entidades.py
+- Criação da tabela entermediaria entre as entidades receita e produto e problemas de importação entre o database.py e entidades.py
 
 ## Como resolvi
 
-Pesquisei sobre meus problemas no google e fui ao site abaixo:
+- Pesquisei sobre meus problemas no google e fui ao site abaixo:
 
 ### [https://pt.stackoverflow.com/questions/239413/flask-relacionamento-de-tabelas-sqlalchemy](https://pt.stackoverflow.com/questions/239413/flask-relacionamento-de-tabelas-sqlalchemy)
 
----
+
 
 # Data 14/10/2026
 
 ## O que foi feito
 
-Proteção das colunas no Models com "nullable = False.
+- Proteção das colunas no Models com "nullable = False.
 
 ## Próximo passo
 
-Criação das camadas C e V do MCV -- Controlers -- e -- Views -- Contendo as funções e operações de cada entidade além dos arquivos HTML e CSS para visualização das operações e entidades funcionais do projeto.
+- Criação das camadas C e V do MCV -- Controlers -- e -- Views -- Contendo as funções e operações de cada entidade além dos arquivos HTML e CSS para visualização das operações e entidades funcionais do projeto.
 
 ## Dificuldades encontradas
 
-Não houve dificuldade.
+- Não houve dificuldade.
 
 ## Como resolvi
 
-Não precisei resolver pois não houve dificuldade.
+- Não precisei resolver pois não houve dificuldade.
 
----
+
 
 # Data 15/10/2026
 
@@ -87,19 +87,19 @@ Não precisei resolver, pois não houve dificuldade.
 # Data 16/10/2026
 
 ## O que foi feito
-- Criação dos métodos do usuario em models - Criação, atualização, delete e receber o id da sessão -
-- Criação das rotas do Auth: login, logout e cadastro
-- Criação da pasta services para centralização dos métodos que necessitam de conexão com o banco e lógica de negócio
-- Criação das pastas dos templates para os devidos Blueprints bem como suas inicializações e importações nos routes.py
-- Criação dos services do blueprint produto e controllers dos produtos
-- Criação da lógica do preenchimento do banco de dados em seed.py
-- Criação da coluna categoria na entidade produtos para buscar os produtos pela categoria
-- Correções nas rotas e linkagens nos blueprints Auth e produto
+- Criação dos métodos do usuario em models - Criação, atualização, delete e receber o id da sessão.
+- Criação das rotas do Auth: login, logout e cadastro.
+- Criação da pasta services para centralização dos métodos que necessitam de conexão com o banco e lógica de negócio.
+- Criação das pastas dos templates para os devidos Blueprints bem como suas inicializações e importações nos routes.py.
+- Criação dos services do blueprint produto e controllers dos produtos.
+- Criação da lógica do preenchimento do banco de dados em seed.py.
+- Criação da coluna categoria na entidade produtos para buscar os produtos pela categoria.
+- Correções nas rotas e linkagens nos blueprints Auth e produto.
 
 ## Próximo passo
-- Criação do restante das rotas que envolvem a entidade do Usuario, Carrinho e Compra
-- Criar e terminar a Camada View (Templates)
-- Ligar as camadas do MVC para visualização inicial das funcionalidades do projeto
+- Criação do restante das rotas que envolvem a entidade do Usuario, Carrinho e Compra.
+- Criar e terminar a Camada View (Templates).
+- Ligar as camadas do MVC para visualização inicial das funcionalidades do projeto.
 
 ## Dificuldades encontradas
 
@@ -107,7 +107,7 @@ Não houve dificuldade.
 
 ## Como resolvi
 
-Não precisei resolver, pois não houve dificuldade.
+- Não precisei resolver, pois não houve dificuldade.
 
 
 # Data: 17/10/2026
@@ -118,7 +118,7 @@ Não precisei resolver, pois não houve dificuldade.
 
 - Corrige erros de lógica em seed.py, como adição da importação do método que cria o banco.
 
-- Criação de 2 novos métodos dentro do service do produto, buscando produtos no historico de compras e a listagem dos comentários sobre os produtos
+- Criação de 2 novos métodos dentro do service do produto, buscando produtos no historico de compras e a listagem dos comentários sobre os produtos.
 
 - Corrige declaração das rotas do blueprint Auth e a prepara para futuras interações entre os templates index, login  e cadastro.
 
@@ -132,7 +132,7 @@ Não precisei resolver, pois não houve dificuldade.
 
 - Criação dos templates e estilização relacionados ao usuário: editar_usuario, excluir_usuario, login, cadastro, etc
 
-- Criação das rotas de excluir o usuário e editá-lo
+- Criação das rotas de excluir o usuário e editá-lo.
 ## Próximo passo: 
 - Criar o restante dos Views e Controllers necessários, além de integrar as diferentes páginas com seus respectivos backends.
 ## Dificuldades encontradas: 
@@ -145,3 +145,27 @@ fui na documentação do sqlalchemy.
 ### https://docs.sqlalchemy.org/en/20/orm/queryguide/select.html
 
 - Renomeando as rotas nos blueprints e nos url_for() dos templates, nada difícil.
+
+
+# Data: 22/10/2026
+
+## O que foi feito
+
+- Criação dos services do carrinho
+- implementação da lógica funcional da adição dos produtos ao carrinho, Controler e Model sem o View.
+- Revisão da camada View na página do usuário, ajuste no nome.
+- Adição de um produto novo e uma nova categoria de produtos no seed.py.
+
+## Próximo passo
+
+- Finalização dos serviços do carrinho + integração com View estilizado.
+- Construção das camadas C e V para a entidade compras junto de verificações de segurança com login.
+- Criação das imagens para cada produto.
+
+## Dificuldades encontradas
+
+- Integração dos produtos no carrinho.
+
+## Como resolvi
+
+- Consultando códigos do professor prévios, especificamente o código sobre o cadastro de livros.
