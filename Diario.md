@@ -169,3 +169,21 @@ fui na documentação do sqlalchemy.
 ## Como resolvi
 
 - Consultando códigos do professor prévios, especificamente o código sobre o cadastro de livros.
+
+# Data: 23/10/2026
+
+## O que foi feito
+
+- rota e service de remoção do produto do carrinho.
+
+## Próximo passo
+
+- ordernar o carrinho por ordem de pedido.
+
+## Dificuldades encontradas
+
+- Não houve dificuldade.
+
+## Como resolvi
+
+- so mudei a logica de adicionar para remover.
