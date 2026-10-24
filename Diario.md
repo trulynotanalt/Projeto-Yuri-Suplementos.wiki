@@ -212,10 +212,10 @@ fui na documentação do sqlalchemy.
 
 ## Como resolvi
 
-- Pesquisei nos seguintes sites abaixo em busca de uma forma para alterar a consulta e cheguei em um método chamado .options e um joinedLoad
+- Pesquisei nos seguintes sites abaixo em busca de uma forma para alterar a consulta e cheguei em um método chamado .options e um joinedLoad.
 ### https://zappytalks.medium.com/understanding-the-error-detachedinstanceerror-in-sqlalchemy-53ef13eecfa0
 ### https://docs.sqlalchemy.org/en/21/orm/queryguide/relationships.html
 
 - Tirei a declaração da variavel comentarios do if em app.py que verifica se tem um id do usuario na sessão.
 
-- Usei um for para dar add em cada coluna enquanto existisse algum valor na lista
+- Usei um for para dar add em cada coluna enquanto existisse algum valor na lista.
