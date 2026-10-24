@@ -187,3 +187,35 @@ fui na documentação do sqlalchemy.
 ## Como resolvi
 
 - so mudei a logica de adicionar para remover.
+
+
+# Data: 24/10/2026
+
+## O que foi feito
+
+- Criação da entidade Comentário junto dos relacionamentos 1:N entre usuário e produto, em vez de ser uma lista criada direta no index.html.
+- Criação dos services da entidade Comentário para listagem dos comentarios.
+- Alteração do nome e descrição de 1 produto.
+- População do banco de dados com os comentários em seed.py. 
+
+## Próximo passo
+
+- Finalizar os serviços do carrinho e começar a produzir os controllers da entidade compra.
+
+## Dificuldades encontradas
+
+- Criar o método da listagem dos comentários devido ao erro DetachedInstanceError, ligado ao tempo de abertura e fechamento das conexões entre a sessão com as entidades produto e comentário.
+
+- Erro ao tentar encontrar comentários, sugestões e os produtos quando abria em um navegador nunca usado antes. A página inicial não rodava.
+
+- Erro em usar o add.all na lista dos comentários.
+
+## Como resolvi
+
+- Pesquisei nos seguintes sites abaixo em busca de uma forma para alterar a consulta e cheguei em um método chamado .options e um joinedLoad
+### https://zappytalks.medium.com/understanding-the-error-detachedinstanceerror-in-sqlalchemy-53ef13eecfa0
+### https://docs.sqlalchemy.org/en/21/orm/queryguide/relationships.html
+
+- Tirei a declaração da variavel comentarios do if em app.py que verifica se tem um id do usuario na sessão.
+
+- Usei um for para dar add em cada coluna enquanto existisse algum valor na lista
