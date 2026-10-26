@@ -219,3 +219,21 @@ fui na documentação do sqlalchemy.
 - Tirei a declaração da variavel comentarios do if em app.py que verifica se tem um id do usuario na sessão.
 
 - Usei um for para dar add em cada coluna enquanto existisse algum valor na lista.
+
+# Data: 23/10/2026
+
+## O que foi feito
+
+- rotas e services das compras.
+
+## Próximo passo
+
+- colocar a descrição das compras como sendo a informação do produto e juntar o view com o blueprint.
+
+## Dificuldades encontradas
+
+- houve certa dificuldade para manipular a tabela de produtos_compra.
+
+## Como resolvi
+
+- so mudei a logica do carrinho e adaptei pras compras.
