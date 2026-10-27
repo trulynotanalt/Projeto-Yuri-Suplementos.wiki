@@ -248,6 +248,7 @@ fui na documentação do sqlalchemy.
 - Correção da ordem de aparecimento das categorias na página da loja.
 - Implementação do jinja para aparecimento e validação das imagens.
 - Alteração forçada do css para comportar todas as imagens.
+- Verificação e proteção do acesso às rotas do produto e detalhes dos produtos nos controllers dos produtos
 
 ## Próximo passo
 
