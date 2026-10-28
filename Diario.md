@@ -274,3 +274,21 @@ https://docs.python.org/pt-br/3/library/pathlib.html
 - Uso do método is_file para verificar se o arquivo existe em tal diretório ou caminho pelo site do python.
 https://docs.python.org/pt-br/3/library/pathlib.html
 - Tentativas e erros criando e colocando a função presente no service imagens_produtos em vários arquivos diferentes, até testar a possibilidade de fazer essa consulta da imagens nas rotas globais base do projeto, ou seja, ao lado do index. E chamando a função do app.py em vez de chamar diretamente a função imagem_do_produto no service.
+
+# Data: 27/10/2026
+
+## O que foi feito
+
+- correção da integração da compra e do carrinho na dev, incluindo rotas, serivces e template.
+
+## Próximo passo
+
+- corrigir alguns erros relacionados a lógica(provavelmente é minha parte que ta dando errado).
+
+## Dificuldades encontradas
+
+- houve uma certa complexidade para entender o que estava escrito no html e no service.
+
+## Como resolvi
+
+- observando e testando resolvi o problema no html e no service foi mais complicado, o codigo anteriormente feito foi para um estilo totalmente diferente, por issoc tive que corrigir a forma como as compras eram listadas.
