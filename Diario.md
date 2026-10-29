@@ -296,3 +296,23 @@ https://docs.python.org/pt-br/3/library/pathlib.html
 
 - Observando e testando resolvi o problema no html e no service foi mais complicado, o codigo anteriormente feito foi para um estilo totalmente diferente, por issoc tive que corrigir a forma como as compras eram listadas.
 - Mudando estilos do css quanto as imagens.
+
+
+# Data: 29/10/2026
+
+## O que foi feito
+
+- Atualização mínima e sutil no css do carrinho.
+
+## Próximo passo
+
+- Corrigir alguns erros relacionados a lógica(Compras repetidas e iguais para todos os usuários, lista de compras que não absorve novos produtos colocados em outros carrinhos).
+- Corrigir erro de exibição do usuário após ter efetuado uma compra.
+
+## Dificuldades encontradas
+
+- A digitar.
+
+## Como resolvi
+
+- A dizer.
