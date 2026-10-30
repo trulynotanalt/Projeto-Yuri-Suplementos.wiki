@@ -311,8 +311,27 @@ https://docs.python.org/pt-br/3/library/pathlib.html
 
 ## Dificuldades encontradas
 
-- A digitar.
+- Não houve dificuldade.
 
 ## Como resolvi
 
-- A dizer.
+- Não precisei resolver pois não houve dificuldade.
+
+# Data: 30/10/2026
+
+## O que foi feito
+
+- Correção de um bug quando o usuário acessava seu perfil após realizar uma compra.
+
+## Próximo passo
+
+- Correção de um bug na hora de deletar um usuário.
+- Finalizar o readme com as funções dos membros restantes.
+
+## Dificuldades encontradas
+
+- Encontrar o local do erro do usuário
+
+## Como resolvi
+
+- Usei o selectinload no get_usuario para alterar a lógica de exibição dos usuários.
