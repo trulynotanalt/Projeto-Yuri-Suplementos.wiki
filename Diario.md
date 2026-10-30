@@ -322,6 +322,7 @@ https://docs.python.org/pt-br/3/library/pathlib.html
 ## O que foi feito
 
 - Correção de um bug quando o usuário acessava seu perfil após realizar uma compra.
+- Adição de um link na página do usuário para visualizar a página de compras dele.
 
 ## Próximo passo
 
