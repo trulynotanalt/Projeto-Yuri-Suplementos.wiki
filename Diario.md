@@ -336,28 +336,9 @@ https://docs.python.org/pt-br/3/library/pathlib.html
 
 ## O que foi feito
 
-- adapta service/compra p/ quantidade.
-- adiciona column quantidade em compra_produto e em rota/compra.
-- adapta o template para usar quantidade.
-
-## Próximo passo
-
-- correção do erro de lógica em descrição de compras(o que estaria escrito).
-
-## Dificuldades encontradas
-
-- não houve dificuldade.
-
-## Como resolvi
-
-- foi mais de boa, olhei o que fiz antes e deu tudo certo.
-
-
-
-# Data: 29/10/2026
-
-## O que foi feito
-
+- Adapta service/compra p/ quantidade.
+- Adiciona column quantidade em compra_produto e em rota/compra.
+- Adapta o template para usar quantidade.
 - Atualização mínima e sutil no css do carrinho.
 
 ## Próximo passo
@@ -371,7 +352,7 @@ https://docs.python.org/pt-br/3/library/pathlib.html
 
 ## Como resolvi
 
-- Não precisei resolver pois não houve dificuldade.
+- Foi mais de boa, olhei o que fiz antes e deu tudo certo.
 
 
 
