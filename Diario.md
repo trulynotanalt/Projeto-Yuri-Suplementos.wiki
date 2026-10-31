@@ -224,19 +224,19 @@ fui na documentação do sqlalchemy.
 
 ## O que foi feito
 
-- rotas e services das compras.
+- Rotas e services das compras.
 
 ## Próximo passo
 
-- colocar a descrição das compras como sendo a informação do produto e juntar o view com o blueprint.
+- Colocar a descrição das compras como sendo a informação do produto e juntar o view com o blueprint.
 
 ## Dificuldades encontradas
 
-- houve certa dificuldade para manipular a tabela de produtos_compra.
+- Houve certa dificuldade para manipular a tabela de produtos_compra.
 
 ## Como resolvi
 
-- so mudei a logica do carrinho e adaptei pras compras.
+- Mudei a logica do carrinho e adaptei pras compras.
 
 
 
@@ -245,33 +245,16 @@ fui na documentação do sqlalchemy.
 ## O que foi feito
 
 - adiciona o html de carrinho em view.
-
-## Próximo passo
-
-- adaptar compra e carrinho para usar quantidade.
-
-## Dificuldades encontradas
-
-- não houve dificuldade.
-
-## Como resolvi
-
-- gpt que fez o html, só fiz comitar.
-
-
-# Data: 27/10/2026
-
-## O que foi feito
-
 - Implementação dos serviços para as imagens dos produtos.
 - Implementação das imagens dos produtos com a integração das camadas View, Model e Controllers.
 - Correção da ordem de aparecimento das categorias na página da loja.
 - Implementação do jinja para aparecimento e validação das imagens.
 - Alteração forçada do css para comportar todas as imagens.
-- Verificação e proteção do acesso às rotas do produto e detalhes dos produtos nos controllers dos produtos
+- Verificação e proteção do acesso às rotas do produto e detalhes dos produtos nos controllers dos produtos.
 
 ## Próximo passo
 
+- Adaptar compra e carrinho para usar quantidade.
 - Implementar a Camada controller junto da View das entidades compras e carrinho
 
 ## Dificuldades encontradas
@@ -286,6 +269,7 @@ fui na documentação do sqlalchemy.
 
 ## Como resolvi
 
+- Comitando o html do carrinho.
 - Criando uma lista manual dos produtos relacionando os nomes dos produtos presentes no database.py com nomes dos arquivos das imagens selecionados manualmente.
 - Utilizando recursos do jinja de refinições das variaveis e de condicionais relacionando a função imagem_produto_url do app.py que recebe a função que busca a imagem no service da imagem do produto.
 - Forçar a mudança de proporção das imagens, mesmo que nem todas caibam no fundo, além de tentar mascarar algumas imagens com fundos únicos.
@@ -294,6 +278,8 @@ https://docs.python.org/pt-br/3/library/pathlib.html
 - Uso do método is_file para verificar se o arquivo existe em tal diretório ou caminho pelo site do python.
 https://docs.python.org/pt-br/3/library/pathlib.html
 - Tentativas e erros criando e colocando a função presente no service imagens_produtos em vários arquivos diferentes, até testar a possibilidade de fazer essa consulta da imagens nas rotas globais base do projeto, ou seja, ao lado do index. E chamando a função do app.py em vez de chamar diretamente a função imagem_do_produto no service.
+
+
 
 
 # Data: 28/10/2026
