@@ -286,13 +286,16 @@ https://docs.python.org/pt-br/3/library/pathlib.html
 
 ## O que foi feito
 
-- corrige rota/compra_adicionar para ser usada no template que também foi corrigido.
-- adiciona proteção rotas/compra e carrinho.
-- corrige o service/compra com alguns problemas para a dev atual e a lógica utilizada.
-- adiciona column quantidade em carrinho_produto.
-- ajusta e adiciona no service/carrinho p/ usar quantidade.
-- corrige rota/compra e carrinho na parte de redirecionar p/ login, e adiciona rota/carrinho_retirar.
-- adapta e testa sem finalizar o template/carrinho p/ usar quantidade.
+- Corrige rota/compra_adicionar para ser usada no template que também foi corrigido.
+- Adiciona proteção rotas/compra e carrinho.
+- Corrige o service/compra com alguns problemas para a dev atual e a lógica utilizada.
+- Adiciona column quantidade em carrinho_produto.
+- Ajusta e adiciona no service/carrinho p/ usar quantidade.
+- Corrige rota/compra e carrinho na parte de redirecionar p/ login, e adiciona rota/carrinho_retirar.
+- Adapta e testa sem finalizar o template/carrinho p/ usar quantidade.
+- Correção da integração da compra e do carrinho na dev, incluindo rotas, services e template.
+- Correção do aparecimento das imagens dos produtos nos templates de compras e carrinho.
+- Correção dos links de direcionamento ao perfil do usuario em compras e na home.
 
 ## Próximo passo
 
@@ -300,35 +303,15 @@ https://docs.python.org/pt-br/3/library/pathlib.html
 
 ## Dificuldades encontradas
 
-- houve certa dificuldade no service para utilizar quantidade.
-
-## Como resolvi
-
-- continuei olhando a documentação do select.
-
-
-
-# Data: 28/10/2026
-
-## O que foi feito
-
-- Correção da integração da compra e do carrinho na dev, incluindo rotas, serivces e template.
-- Correção do aparecimento das imagens dos produtos nos templates de compras e carrinho.
-- Correção dos links de direcionamento ao perfil do usuario em compras e na home.
-
-## Próximo passo
-
-- Corrigir alguns erros relacionados a lógica(Compras repetidas e iguais para todos os usuários, lista de compras que não absorve novos produtos colocados em outros carrinhos).
-
-## Dificuldades encontradas
-
+- Houve certa dificuldade no service para utilizar quantidade.
 - Houve uma certa complexidade para entender o que estava escrito no html e no service.
 - Usar o jinja para o aparecimento das imagens.
 
 ## Como resolvi
 
+- continuei olhando a documentação do select.
 - Observando e testando resolvi o problema no html e no service foi mais complicado, o codigo anteriormente feito foi para um estilo totalmente diferente, por issoc tive que corrigir a forma como as compras eram listadas.
-- Mudando estilos do css quanto as imagens.
+- Mudando estilos do css das imagens.
 
 
 
