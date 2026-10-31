@@ -437,15 +437,27 @@ https://docs.python.org/pt-br/3/library/pathlib.html
 
 - corrige service/produto para usar quantidade.
 - corrige template/perfil para usar quantidade.
+- Corrige o delete do usuário, que antes deletava apenas o usuário, agora deleta tudo que for relacionado a ele junto a ele para evitar quaisquer erros de reaproveitamento.
+- Cria uma verificação adicional nos routes do user_bp para evitar que seja possível acessar perfis de outros usuários estando deslogado pela página inicial.
+- Cria função para verificar se o id do usuário está presente na sessão, caso contrário, a sessão será limpa e o usuario fica deslogado.
+- Adiciona argumento específico para as tabelas Usuario, Compra e Carrinho em models para evitar reaproveitamento dos ids de outros usuários já existentes junto de cascade no Usuario para não permitir heranças entre futuros usuários.
+- Altera a maneira que os produtos comprados são exibidos para que produtos já comprados não reapareçam no card, sendo incluidos na variavel vistos.
 
 ## Próximo passo
 
-- corrigir qualquer erro encontrado.
+- Aguardar a avaliação do docente.
 
 ## Dificuldades encontradas
 
-- não houve dificuldade.
+- Troca da lógica do delete do usuário.
+- Uso e onde colocar o cascade e do __table_args__ = {'sqlite_autoincrement': True}
+- Reformulação do código dos produtos comprados no jinja.
 
 ## Como resolvi
 
-- usando o que já foi feito anteriormente.
+- Usando o que já foi feito anteriormente.
+- Forçando o delete de tudo que existe relacionado ao usuário, e não somente ele.
+- Buscando informações sobre heranças e uso repetido nos links abaixo
+https://www.sqlitetutorial.net/sqlite-autoincrement/
+https://docs.sqlalchemy.org/en/21/orm/cascades.html
+- Envolvendo uma lógica de verificação de itens dentro de um dicionário, caso algo já esteja no card do produto, esse algo será enviado a lista de vistos, caso contrário, vai para o card.
