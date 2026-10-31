@@ -239,6 +239,26 @@ fui na documentação do sqlalchemy.
 - so mudei a logica do carrinho e adaptei pras compras.
 
 
+
+# Data: 27/10/2026
+
+## O que foi feito
+
+- adiciona o html de carrinho em view.
+
+## Próximo passo
+
+- adaptar compra e carrinho para usar quantidade.
+
+## Dificuldades encontradas
+
+- não houve dificuldade.
+
+## Como resolvi
+
+- gpt que fez o html, só fiz comitar.
+
+
 # Data: 27/10/2026
 
 ## O que foi feito
@@ -275,6 +295,33 @@ https://docs.python.org/pt-br/3/library/pathlib.html
 https://docs.python.org/pt-br/3/library/pathlib.html
 - Tentativas e erros criando e colocando a função presente no service imagens_produtos em vários arquivos diferentes, até testar a possibilidade de fazer essa consulta da imagens nas rotas globais base do projeto, ou seja, ao lado do index. E chamando a função do app.py em vez de chamar diretamente a função imagem_do_produto no service.
 
+
+# Data: 28/10/2026
+
+## O que foi feito
+
+- corrige rota/compra_adicionar para ser usada no template que também foi corrigido.
+- adiciona proteção rotas/compra e carrinho.
+- corrige o service/compra com alguns problemas para a dev atual e a lógica utilizada.
+- adiciona column quantidade em carrinho_produto.
+- ajusta e adiciona no service/carrinho p/ usar quantidade.
+- corrige rota/compra e carrinho na parte de redirecionar p/ login, e adiciona rota/carrinho_retirar.
+- adapta e testa sem finalizar o template/carrinho p/ usar quantidade.
+
+## Próximo passo
+
+- continuar a correção em compras para usar quantidade.
+
+## Dificuldades encontradas
+
+- houve certa dificuldade no service para utilizar quantidade.
+
+## Como resolvi
+
+- continuei olhando a documentação do select.
+
+
+
 # Data: 28/10/2026
 
 ## O que foi feito
@@ -298,6 +345,29 @@ https://docs.python.org/pt-br/3/library/pathlib.html
 - Mudando estilos do css quanto as imagens.
 
 
+
+# Data: 29/10/2026
+
+## O que foi feito
+
+- adapta service/compra p/ quantidade.
+- adiciona column quantidade em compra_produto e em rota/compra.
+- adapta o template para usar quantidade.
+
+## Próximo passo
+
+- correção do erro de lógica em descrição de compras(o que estaria escrito).
+
+## Dificuldades encontradas
+
+- não houve dificuldade.
+
+## Como resolvi
+
+- foi mais de boa, olhei o que fiz antes e deu tudo certo.
+
+
+
 # Data: 29/10/2026
 
 ## O que foi feito
@@ -316,6 +386,29 @@ https://docs.python.org/pt-br/3/library/pathlib.html
 ## Como resolvi
 
 - Não precisei resolver pois não houve dificuldade.
+
+
+
+# Data: 30/10/2026
+
+## O que foi feito
+
+- corrige a descrição das compras.
+- corrige rota para perfil.
+
+## Próximo passo
+
+- corrigir qualquer erro encontrado.
+
+## Dificuldades encontradas
+
+- pesquisei um contador no google para poder usar no html.
+
+## Como resolvi
+
+- usei loop.index para o contador de compras.
+
+
 
 # Data: 30/10/2026
 
@@ -336,3 +429,23 @@ https://docs.python.org/pt-br/3/library/pathlib.html
 ## Como resolvi
 
 - Usei o selectinload no get_usuario para alterar a lógica de exibição dos usuários.
+
+
+# Data: 31/10/2026
+
+## O que foi feito
+
+- corrige service/produto para usar quantidade.
+- corrige template/perfil para usar quantidade.
+
+## Próximo passo
+
+- corrigir qualquer erro encontrado.
+
+## Dificuldades encontradas
+
+- não houve dificuldade.
+
+## Como resolvi
+
+- usando o que já foi feito anteriormente.
