@@ -393,42 +393,29 @@ https://docs.python.org/pt-br/3/library/pathlib.html
 
 ## O que foi feito
 
-- corrige a descrição das compras.
-- corrige rota para perfil.
-
-## Próximo passo
-
-- corrigir qualquer erro encontrado.
-
-## Dificuldades encontradas
-
-- pesquisei um contador no google para poder usar no html.
-
-## Como resolvi
-
-- usei loop.index para o contador de compras.
-
-
-
-# Data: 30/10/2026
-
-## O que foi feito
-
 - Correção de um bug quando o usuário acessava seu perfil após realizar uma compra.
 - Adição de um link na página do usuário para visualizar a página de compras dele.
+- Correção a descrição das compras.
+- Correção da rota para perfil.
+- Correção de um bug ao deletar o usuário que já fez uma compra e tentar logar com outro usuário.
 
 ## Próximo passo
 
-- Correção de um bug na hora de deletar um usuário.
+- Corrigir qualquer erro encontrado.
 - Finalizar o readme com as funções dos membros restantes.
 
 ## Dificuldades encontradas
 
-- Encontrar o local do erro do usuário
+- Fazer o contador da quantidade dos produtos no perfil do usuário.
+- Encontrar o local do erro do usuário após efetuar uma compra.
+- Localizar o erro do delete do usuário.
 
 ## Como resolvi
 
-- Usei o selectinload no get_usuario para alterar a lógica de exibição dos usuários.
+- Usando o selectinload no get_usuario para alterar a lógica de exibição dos usuários.
+- Pesquisando um contador no google para poder usar no html e achei o loop.index para o contador de compras.
+- Usando o cascade = "all, delete-orphan" na classe Usuario coluna carrinho.
+
 
 
 # Data: 31/10/2026
