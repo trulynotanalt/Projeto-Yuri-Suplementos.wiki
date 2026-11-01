@@ -323,6 +323,7 @@ https://docs.python.org/pt-br/3/library/pathlib.html
 - Adiciona column quantidade em compra_produto e em rota/compra.
 - Adapta o template para usar quantidade.
 - Atualização mínima e sutil no css do carrinho.
+- Correção de erros no login e no cadastro do usuário, principalmente no envio de informações incorretas ou já existentes.
 
 ## Próximo passo
 
@@ -331,7 +332,7 @@ https://docs.python.org/pt-br/3/library/pathlib.html
 
 ## Dificuldades encontradas
 
-- Não houve dificuldade.
+Somente na hora de buscar a causa dos erros do login, mas tudo foi resolvido rapidamente.
 
 ## Como resolvi
 
